@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>Rhea Xinxo · Portfolio</title>
+    <meta name="description" content="Rhea Xinxo, MD Candidate at McMaster University: podcasts, videos and visual learning resources." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="sidebar-inner">
+        <a class="avatar" href="#about" id="avatar"></a>
+        <h1 class="name" id="name"></h1>
+        <p class="tagline" id="tagline"></p>
+        <nav class="nav">
+          <a href="#about">About</a>
+          <a href="#media">Media</a>
+          <a href="#resources">Resources</a>
+          <a href="#interests-section">Interests</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <p class="sidebar-links" id="sidebar-links"></p>
+      </div>
+    </aside>
+
+    <main class="content">
+      <section id="about">
+        <h2>About</h2>
+        <div id="about-body" class="prose"></div>
+      </section>
+
+      <section id="media">
+        <h2>Media</h2>
+        <h3>Podcasts</h3>
+        <p class="group-note" id="podcasts-intro"></p>
+        <div id="podcasts" class="episodes"></div>
+        <h3>Video</h3>
+        <div id="videos" class="video-list"></div>
+      </section>
+
+      <section id="resources">
+        <h2>Resources</h2>
+        <p class="lead">Infographics and handouts for students, patients and care providers. Click any card to open the PDF.</p>
+        <div id="resource-groups"></div>
+      </section>
+
+      <section id="interests-section">
+        <h2>Interests</h2>
+        <dl id="interests" class="interests"></dl>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <div id="contact-body" class="prose"></div>
+      </section>
+
+      <footer class="footer">© <span id="year"></span> <span id="footer-name"></span></footer>
+    </main>
+
+    <script src="content.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
