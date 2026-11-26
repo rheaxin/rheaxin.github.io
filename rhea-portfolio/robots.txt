@@ -1,0 +1,22 @@
+# Search engines are deliberately NOT disallowed here: they must be able to fetch
+# pages to see the noindex meta tag / X-Robots-Tag header. A Disallow would hide
+# those signals and a linked URL could still be listed (URL-only, no content).
+
+# Archives and AI crawlers don't need to see noindex; keep them out entirely.
+User-agent: ia_archiver
+User-agent: archive.org_bot
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: OAI-SearchBot
+User-agent: CCBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: PerplexityBot
+User-agent: Bytespider
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: *
+Allow: /
